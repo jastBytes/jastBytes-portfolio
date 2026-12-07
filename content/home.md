@@ -48,7 +48,7 @@ I use AI coding agents daily, both at work and for my own projects, and care abo
 
 * **[Claude Code](https://www.anthropic.com/claude-code)** — agentic development from planning to pull request, including repository guidance for agents (`AGENTS.md` / `CLAUDE.md`), reviews and CI fixes
 * **[opencode](https://opencode.ai/)** — open-source terminal coding agent, used with different model providers
-* **[Docker Sandboxes](https://docs.docker.com/ai/sandboxes/)** — running coding agents in isolated containers so they can work autonomously without access to the host or real credentials
+* **[Docker Sandboxes](https://docs.docker.com/ai/sandboxes/)** — running coding agents in isolated containers so they can work autonomously without access to the host or real credentials, and writing custom mixins to extend sandbox environments with the tooling a project needs
 
 [gtui](https://github.com/jastBytes/gardenctl-tui) is an example: most of its code was written by an AI agent, kept in check by tests, CI and review.
 
