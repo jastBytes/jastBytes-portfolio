@@ -12,13 +12,16 @@ Hi, I’m Jan Steffen, a Senior Cloud Engineer based in Oberems, Hessen, Germany
 * since 03/2026 | Senior Cloud Engineer, SKE (STACKIT Kubernetes Engine) team
   * Build and operate STACKIT's managed Kubernetes Engine (SKE), developing customer-facing features and Kubernetes operators in Go on top of Gardener
   * Built the [Workload Identity](https://docs.stackit.cloud/products/runtime/kubernetes-engine/how-tos/workload-identity/) feature, letting workloads authenticate to STACKIT APIs via short-lived, automatically issued tokens instead of static secrets
-  * Contribute upstream to [Gardener](https://github.com/gardener/gardener), the open-source project SKE is built on
+  * Work on the [Kata Containers runtime extension](https://github.com/stackitcloud/gardener-extension-runtime-kata) for Gardener, which runs workloads in VM-isolated sandboxes on SKE (e.g. admission webhook checks, govulncheck in CI, release pipeline)
+  * Work on the [STACKIT Pod Identity Webhook](https://github.com/stackitcloud/stackit-pod-identity-webhook) and the related SKE changes in the [STACKIT Terraform provider](https://github.com/stackitcloud/terraform-provider-stackit)
+  * Occasional upstream contributions to [Gardener](https://github.com/gardener/gardener), the open-source project SKE is built on
 
 ### BWI GmbH [🌐](https://www.bwi.de)
 
 * 04/2023 - 02/2026 | Senior Cloud Engineer (internal title: Lead IT Architect)
   * Contributed to the [Open Defense Cloud](https://github.com/opendefensecloud), the Bundeswehr's open-source cloud platform for digital sovereignty
-  * Worked on ARC (Artifact Conduit), a gateway for transferring software artifacts across security zones with automated policy compliance scanning
+  * Worked on [ARC (Artifact Conduit)](https://github.com/opendefensecloud/artifact-conduit), a gateway for transferring software artifacts across security zones with automated policy compliance scanning
+  * Contributed to [Solution Arsenal (Solar)](https://github.com/opendefensecloud/solution-arsenal), mainly the Discovery API and controller, OCM pipeline steps and Helm support
 
 ### finleap connect GmbH [🌐](https://connect.finleap.com/)
 
@@ -39,10 +42,27 @@ Hi, I’m Jan Steffen, a Senior Cloud Engineer based in Oberems, Hessen, Germany
 
 * 10/2010 - 09/2015 | Software Engineer
 
+## AI-Assisted Development
+
+I work with AI coding agents at work and in my own projects:
+
+* **[Claude Code](https://www.anthropic.com/claude-code)** — planning, implementing and reviewing changes, fixing CI, and writing repository guidance for agents (`AGENTS.md` / `CLAUDE.md`)
+* **[opencode](https://opencode.ai/)** — open-source terminal coding agent
+* **[Docker Sandboxes](https://docs.docker.com/ai/sandboxes/)** — running coding agents in isolated sandboxes without access to the host or real credentials, and writing custom mixins that add the tooling a project needs
+
+Most of the code of [gtui](https://github.com/jastBytes/gardenctl-tui) was written this way, backed by tests, CI and review.
+
 ## Projects
 
+* **[gtui (gardenctl-tui)](https://github.com/jastBytes/gardenctl-tui)** — A terminal UI for [Gardener](https://gardener.cloud/): browse gardens, projects, seeds and shoots, see shoot health and launch a shell, `k9s` or `kubectl` already targeted at the selected cluster. Installable via Homebrew (`brew install --cask jastbytes/tap/gtui`)
 * **[hass-addons](https://github.com/jastBytes/hass-addons)** — Home Assistant add-ons: `mediola2mqtt`, a bridge for Mediola home-automation hardware, and `evcc_to_pdf`, a PDF report generator for EVCC EV-charging data
-* **[immich-dlna-proxy](https://github.com/jastBytes/immich-dlna-proxy)** — A Go DLNA media server that exposes Immich photo albums to smart TVs and other DLNA clients without a dedicated app
+* **[immich-dlna-proxy](https://github.com/jastBytes/immich-dlna-proxy)** — A Go DLNA media server that exposes Immich photo albums and named people to smart TVs and other DLNA clients without a dedicated app
+* **[Sonnenblume e.V. Oberems](https://github.com/jastBytes/sonnenblume-ev-website)** — Hugo website for a local non-profit association, with PR previews and a guide so the board can edit content without technical background
+
+## Open Source Contributions
+
+* [Gardener](https://github.com/gardener/gardener) and several [STACKIT](https://github.com/stackitcloud) Gardener extensions and controllers
+* [Home Assistant](https://github.com/home-assistant/core) and [PyViCare](https://github.com/openviess/PyViCare) — domestic hot water circulation schedule services and operation modes for the Viessmann ViCare integration, including documentation
 
 ## Education
 
@@ -57,7 +77,8 @@ Hi, I’m Jan Steffen, a Senior Cloud Engineer based in Oberems, Hessen, Germany
 
 * Kubernetes
 * Gardener
-* Docker
+* Kata Containers
+* Docker / Docker Sandboxes
 * Helm
 * Terraform
 * Ansible
@@ -67,6 +88,10 @@ Hi, I’m Jan Steffen, a Senior Cloud Engineer based in Oberems, Hessen, Germany
 * Gitlab CI/CD
 * gRPC
 * Git
+* GitHub Actions
+* Prow (Kubernetes CI/CD)
+* Claude Code
+* opencode
 
 ## Paradigms / Architectural Patterns
 
