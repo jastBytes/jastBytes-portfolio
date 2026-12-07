@@ -89,6 +89,7 @@ I use AI coding agents daily, both at work and for my own projects, and care abo
 * gRPC
 * Git
 * GitHub Actions
+* Prow (Kubernetes CI/CD)
 * Claude Code
 * opencode
 
