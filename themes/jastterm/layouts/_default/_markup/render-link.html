@@ -1,0 +1,6 @@
+{{- $external := strings.HasPrefix .Destination "http" -}}
+{{- if eq (.Text | plainify) "🌐" -}}
+<a class="site-link" href="{{ .Destination | safeURL }}" aria-label="Website" title="{{ .Destination }}">↗</a>
+{{- else -}}
+<a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $external }} rel="noopener"{{ end }}>{{ .Text }}</a>
+{{- end -}}
