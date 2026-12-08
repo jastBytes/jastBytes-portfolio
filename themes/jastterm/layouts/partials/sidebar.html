@@ -1,0 +1,32 @@
+{{- $t := site.Params.terminal -}}
+<aside class="sidebar" aria-label="About">
+  <div class="sidebar-inner">
+    <div class="ident">
+      <a class="avatar" href="{{ "" | relURL }}">
+        <img src="{{ site.Params.avatar | default "avatar.jpg" | relURL }}" alt="{{ site.Params.author }}" width="112" height="112" />
+      </a>
+      <div>
+        {{ partial "prompt.html" (dict "cmd" "whoami" "short" true) }}
+        <p class="whoami">{{ site.Title }}</p>
+        {{ with $t.role }}<p class="role">{{ . }}</p>{{ end }}
+      </div>
+    </div>
+    {{ with $t.facts }}
+    {{ partial "prompt.html" (dict "cmd" (printf "kubectl describe %s" ($t.user | default "me")) "short" true) }}
+    <dl class="describe">
+      {{ range . }}
+      <dt>{{ .key }}:</dt>
+      <dd{{ with .class }} class="{{ . }}"{{ end }}>{{ .value }}</dd>
+      {{ end }}
+    </dl>
+    {{ end }}
+    {{ with site.Params.social }}
+    {{ partial "prompt.html" (dict "cmd" "ls ~/links" "short" true) }}
+    <ul class="links">
+      {{ range . }}
+      <li><a href="{{ .url }}" target="_blank" rel="noreferrer noopener me">{{ partial "icon.html" (dict "name" .icon) }}<span>{{ lower .name }}</span></a></li>
+      {{ end }}
+    </ul>
+    {{ end }}
+  </div>
+</aside>

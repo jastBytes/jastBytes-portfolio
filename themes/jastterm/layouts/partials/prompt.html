@@ -1,0 +1,2 @@
+{{- $t := site.Params.terminal -}}
+<p class="prompt">{{ if not .short }}<span class="prompt-user">{{ $t.user | default "user" }}@{{ $t.host | default "localhost" }}</span><span class="prompt-sep">:</span>{{ end }}<span class="prompt-path">{{ .path | default "~" }}</span><span class="prompt-sign">{{ if .short }} {{ end }}$</span> <span class="prompt-cmd{{ if .typed }} typed{{ end }}"{{ with .cmd }} style="--chars: {{ len . }}"{{ end }}>{{ .cmd }}</span>{{ if .cursor }}<span class="cursor" aria-hidden="true"></span>{{ end }}</p>

@@ -1,0 +1,5 @@
+{{- with index hugo.Data.jastterm.icons .name -}}
+  {{ safeHTML . }}
+{{- else -}}
+  {{ safeHTML (index hugo.Data.jastterm.icons "external-link") }}
+{{- end -}}

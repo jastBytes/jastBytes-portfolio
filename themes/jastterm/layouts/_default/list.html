@@ -1,0 +1,15 @@
+{{ define "main" }}
+  {{ partial "prompt.html" (dict "cmd" (printf "ls %s" .RelPermalink) "typed" true) }}
+  <article class="doc">
+    {{ with .Title }}<h1 id="title"><span class="heading-hash" aria-hidden="true">#</span> {{ . }}</h1>{{ end }}
+    {{ .Content }}
+    <ul class="listing">
+      {{ range .Pages }}
+      <li><span class="listing-date">{{ .Date.Format "2006-01-02" }}</span> <a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{ else }}
+      <li class="muted">total 0</li>
+      {{ end }}
+    </ul>
+  </article>
+  {{ partial "prompt.html" (dict "cursor" true) }}
+{{ end }}

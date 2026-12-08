@@ -1,0 +1,8 @@
+name = "jastterm"
+license = "MIT"
+description = "A terminal / kubectl inspired one-page theme for jast-bytes.de"
+min_version = "0.140.0"
+
+[author]
+  name = "Jan Steffen"
+  homepage = "https://jast-bytes.de/"

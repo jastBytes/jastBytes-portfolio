@@ -1,7 +1,7 @@
 baseURL = 'https://jast-bytes.de/'
 locale = 'en-us'
 title = 'Jan Steffen'
-theme = "m10c"
+theme = "jastterm" # previous theme: "m10c"
 enableEmoji = true
 
 #[menu]
@@ -25,6 +25,29 @@ enableEmoji = true
 author = "Jan Steffen"
 description = "Senior Cloud Engineer specializing in Kubernetes platforms and cloud infrastructure."
 menu_item_separator = " - "
+
+# settings of the jastterm theme
+[params.terminal]
+user = "jan"
+host = "jast-bytes"
+role = "Senior Cloud Engineer"
+context = "ske"
+[[params.terminal.facts]]
+key = "Status"
+value = "Ready"
+class = "ready"
+[[params.terminal.facts]]
+key = "Location"
+value = "Oberems, DE"
+[[params.terminal.facts]]
+key = "Focus"
+value = "Kubernetes, Gardener"
+[[params.terminal.facts]]
+key = "Languages"
+value = "Go, C#"
+[[params.terminal.facts]]
+key = "Uptime"
+value = "since 2010"
 [[params.social]]
 icon = "mail"
 name = "Email"

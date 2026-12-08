@@ -1,0 +1,43 @@
+{{- $t := site.Params.terminal -}}
+{{- $user := $t.user | default "user" -}}
+{{- $host := $t.host | default "localhost" -}}
+<!doctype html>
+<html lang="{{ site.Language.Locale | default "en-us" }}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} // {{ site.Title }}{{ end }}</title>
+    <link rel="icon" href="{{ site.Params.favicon | default "/favicon.ico" | relURL }}" />
+    {{ hugo.Generator }}
+    <meta name="author" content="{{ site.Params.author }}" />
+    <meta name="description" content="{{ if .IsHome }}{{ site.Params.description }}{{ else }}{{ .Description | default site.Params.description }}{{ end }}" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#0b1016" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f6f3ea" media="(prefers-color-scheme: light)" />
+    <link rel="preload" href="{{ "fonts/JetBrainsMono-Regular.woff2" | relURL }}" as="font" type="font/woff2" crossorigin />
+    {{ $style := resources.Get "css/main.css" | resources.Minify | resources.Fingerprint -}}
+    <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}" />
+    {{ with .OutputFormats.Get "rss" -}}
+    {{ printf `<link rel=%q type=%q href=%q title=%q>` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}
+    {{ end -}}
+    {{ template "_internal/opengraph.html" . }}
+    {{ template "_internal/twitter_cards.html" . }}
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <div class="window">
+      <div class="titlebar" aria-hidden="true">
+        <span class="dots"><i></i><i></i><i></i></span>
+        <span class="titlebar-title">{{ $user }}@{{ $host }}: ~ — zsh</span>
+        <span class="titlebar-size">120×40</span>
+      </div>
+      <div class="layout">
+        {{ partial "sidebar.html" . }}
+        <main id="content" class="content">
+          {{ block "main" . }}{{ .Content }}{{ end }}
+        </main>
+      </div>
+      {{ partial "statusbar.html" . }}
+    </div>
+  </body>
+</html>

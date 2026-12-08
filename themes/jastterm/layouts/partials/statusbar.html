@@ -1,0 +1,10 @@
+{{- $t := site.Params.terminal -}}
+<footer class="statusbar">
+  <span class="mode">NORMAL</span>
+  <span class="seg">{{ with .File }}{{ .LogicalName }}{{ else }}{{ .RelPermalink }}{{ end }}</span>
+  <span class="seg seg-hide">utf-8</span>
+  <span class="seg seg-hide">⎈ {{ $t.context | default "kubernetes" }}</span>
+  <span class="spacer"></span>
+  <span class="seg">built {{ now.Format "2006-01-02" }} with hugo {{ hugo.Version }}</span>
+  <span class="seg seg-end">© {{ now.Year }} {{ site.Params.author }}</span>
+</footer>

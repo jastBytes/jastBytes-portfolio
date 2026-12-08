@@ -1,0 +1,10 @@
+{{ define "main" }}
+  {{- $file := "README.md" -}}
+  {{- with .File }}{{ $file = .LogicalName }}{{ end -}}
+  {{ partial "prompt.html" (dict "cmd" (printf "cat %s" $file) "typed" true) }}
+  <article class="doc">
+    {{ if not .IsHome }}{{ with .Title }}<h1 id="title"><span class="heading-hash" aria-hidden="true">#</span> {{ . }}</h1>{{ end }}{{ end }}
+    {{ .Content }}
+  </article>
+  {{ partial "prompt.html" (dict "cursor" true) }}
+{{ end }}
