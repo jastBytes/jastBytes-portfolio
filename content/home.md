@@ -12,7 +12,7 @@ Hi, I’m Jan Steffen, a Senior Cloud Engineer based in Oberems, Hessen, Germany
 * since 03/2026 | Senior Cloud Engineer, SKE (STACKIT Kubernetes Engine) team
   * Build and operate STACKIT's managed Kubernetes Engine (SKE), developing customer-facing features and Kubernetes operators in Go on top of Gardener
   * Worked on the [Workload Identity](https://docs.stackit.cloud/products/runtime/kubernetes-engine/how-tos/workload-identity/) feature, letting workloads authenticate to STACKIT APIs via short-lived, automatically issued tokens instead of static secrets
-  * Work on the [Kata Containers runtime extension](https://github.com/stackitcloud/gardener-extension-runtime-kata) for Gardener, which runs workloads in VM-isolated sandboxes on SKE (e.g. admission webhook checks, govulncheck in CI, release pipeline)
+  * Work on the [Kata Containers runtime extension](https://github.com/stackitcloud/gardener-extension-runtime-kata) for Gardener, which runs workloads in VM-isolated sandboxes on SKE
   * Work on the [STACKIT Pod Identity Webhook](https://github.com/stackitcloud/stackit-pod-identity-webhook) and the related SKE changes in the [STACKIT Terraform provider](https://github.com/stackitcloud/terraform-provider-stackit)
   * Occasional upstream contributions to [Gardener](https://github.com/gardener/gardener), the open-source project SKE is built on
 
@@ -46,7 +46,7 @@ Hi, I’m Jan Steffen, a Senior Cloud Engineer based in Oberems, Hessen, Germany
 
 I work with AI coding agents at work and in my own projects:
 
-* **[Claude Code](https://www.anthropic.com/claude-code)** — planning, implementing and reviewing changes, fixing CI, and writing repository guidance for agents (`AGENTS.md` / `CLAUDE.md`)
+* **[Claude Code](https://www.anthropic.com/claude-code)** — planning, implementing and reviewing changes, fixing CI, and writing repository guidance for agents
 * **[opencode](https://opencode.ai/)** — open-source terminal coding agent
 * **[Docker Sandboxes](https://docs.docker.com/ai/sandboxes/)** — running coding agents in isolated sandboxes without access to the host or real credentials, and writing custom mixins that add the tooling a project needs
 
@@ -102,7 +102,7 @@ Most of the code of [gtui](https://github.com/jastBytes/gardenctl-tui) was writt
 
 ## Programming Languages
 
-* Go - 7 years of working experience
+* Go - 8 years of working experience
 * C# - 9 years of working experience
 
 ## Other Profiles
